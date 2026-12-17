@@ -1,45 +1,43 @@
 # Customer_Churn_prediction_using_ML
 
-## 📌 Project Overview
+
+##  Project Overview
 
 Customer Churn Prediction is a Machine Learning project that predicts whether a customer will leave a company or continue using its services.
 
-This project uses the **Telco Customer Churn Dataset** and the **Logistic Regression** algorithm to predict customer churn based on customer details, subscription information, and service usage.
+This project uses the Telco Customer Churn dataset and Logistic Regression algorithm to predict customer churn based on customer details, subscription information, and service usage.
 
-## 🎯 Objectives
+##  Objectives
 
 - Predict whether a customer is likely to leave the company.
 - Identify important factors that influence customer churn.
 - Apply Machine Learning techniques to customer data.
-- Evaluate the performance of the prediction model.
+- Evaluate the model using performance metrics.
 - Help businesses improve customer retention.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - Jupyter Notebook
 - Machine Learning
 - Logistic Regression
 
-## 📚 Libraries Used
+##  Libraries Used
 
-| Library | Purpose |
-|---|---|
-| Pandas | Data manipulation and analysis |
-| NumPy | Numerical operations |
-| Scikit-learn | Machine Learning and model evaluation |
+- Pandas
+- NumPy
+- Scikit-learn
 
-## 📂 Dataset Description
+##  Dataset Description
 
 **Dataset Name:** Telco Customer Churn
 
 - Total Records: 7,043
 - Total Columns: 21
-- Target Variable: `Churn`
 
-The dataset contains customer information, service details, contract information, monthly charges, total charges, and customer churn status.
+The dataset contains customer information, service details, contract information, monthly charges, total charges, and churn status.
 
-## 📊 Selected Features
+##  Selected Features
 
 The following 13 features are used for prediction:
 
@@ -63,29 +61,29 @@ The following 13 features are used for prediction:
 
 `Churn`
 
-- **Yes:** Customer leaves the company.
-- **No:** Customer continues using the service.
+- Yes – Customer leaves the company.
+- No – Customer continues using the service.
 
-## ⚙️ Project Workflow
+##  Project Workflow
 
 1. Import required Python libraries.
 2. Load the Telco Customer Churn dataset.
 3. Explore and understand the dataset.
 4. Select the required features.
 5. Separate input features (X) and target variable (y).
-6. Convert `TotalCharges` into numeric format.
+6. Convert TotalCharges into numeric format.
 7. Identify numerical and categorical features.
 8. Handle missing values using SimpleImputer.
 9. Apply StandardScaler to numerical features.
 10. Apply OneHotEncoder to categorical features.
-11. Combine preprocessing steps using ColumnTransformer.
+11. Combine preprocessing using ColumnTransformer.
 12. Split the dataset into training and testing data.
 13. Build a Machine Learning pipeline.
 14. Train the Logistic Regression model.
 15. Predict customer churn.
 16. Evaluate the model performance.
 
-## 🤖 Algorithm Used
+##  Algorithm Used
 
 ### Logistic Regression
 
@@ -93,9 +91,9 @@ Logistic Regression is a supervised Machine Learning classification algorithm us
 
 In this project, it predicts whether a customer will leave the company (Yes) or continue using the service (No).
 
-## 📈 Model Evaluation
+##  Model Evaluation
 
-The model performance is evaluated using the following metrics:
+The model is evaluated using the following metrics:
 
 - Accuracy Score
 - Confusion Matrix
@@ -108,7 +106,7 @@ The model performance is evaluated using the following metrics:
 
 **Accuracy: 79.98%**
 
-The Logistic Regression model achieved approximately **79.98% accuracy** on the testing dataset.
+The Logistic Regression model achieved approximately 79.98% accuracy on the testing dataset.
 
 ### Confusion Matrix
 
@@ -124,7 +122,7 @@ The Logistic Regression model achieved approximately **79.98% accuracy** on the 
 | No | 0.84 | 0.89 | 0.87 |
 | Yes | 0.65 | 0.55 | 0.59 |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Customer-Churn-Prediction-using-Machine-Learning/
@@ -141,13 +139,13 @@ Customer-Churn-Prediction-using-Machine-Learning/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/srudhyasankaranarayanan/Customer-Churn-Prediction-using-Machine-Learning.git
+
 ```
 
-### Step 2: Navigate to the Project Folder
+### Step 2: Open the Project Folder
 
 ```bash
-cd Customer-Churn-Prediction-using-Machine-Learning
+cd Customer-Churn-Prediction-using-ML
 ```
 
 ### Step 3: Install Required Libraries
@@ -156,7 +154,7 @@ cd Customer-Churn-Prediction-using-Machine-Learning
 pip install pandas numpy scikit-learn jupyter
 ```
 
-### Step 4: Open Jupyter Notebook
+### Step 4: Start Jupyter Notebook
 
 ```bash
 jupyter notebook
@@ -166,7 +164,7 @@ jupyter notebook
 
 Open `Customer_churn.ipynb` and execute the cells one by one.
 
-##  Applications
+## 💡 Applications
 
 - Customer retention management.
 - Identifying customers who may leave a company.
@@ -174,7 +172,7 @@ Open `Customer_churn.ipynb` and execute the cells one by one.
 - Supporting business decision-making.
 - Developing customer retention strategies.
 
-##  Future Enhancements
+## 🚀 Future Enhancements
 
 - Try other Machine Learning algorithms.
 - Improve model accuracy.
@@ -182,10 +180,24 @@ Open `Customer_churn.ipynb` and execute the cells one by one.
 - Develop a web application for customer churn prediction.
 - Provide predictions for new customer records.
 
-##  Conclusion
+## 📝 Conclusion
 
 This project demonstrates how Machine Learning can be used to predict customer churn using customer data.
 
-The Logistic Regression model achieved approximately **79.98% accuracy** on the testing dataset. This model can help businesses identify customers who may leave and take suitable steps to improve customer retention.
+The Logistic Regression model achieved approximately 79.98% accuracy on the testing dataset. This model can help businesses identify customers who may leave and take suitable steps to improve customer retention.
 
 ---
+
+## 📌 Project Information
+
+- **Project Name:** Customer Churn Prediction Using Machine Learning
+- **Project Category:** Machine Learning
+- **Algorithm:** Logistic Regression
+- **Dataset:** Telco Customer Churn
+- **Programming Language:** Python
+- **Development Environment:** Jupyter Notebook
+
+---
+
+**GitHub Repository:**
+
