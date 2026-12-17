@@ -125,7 +125,7 @@ The Logistic Regression model achieved approximately 79.98% accuracy on the test
 ##  Project Structure
 
 ```text
-Customer-Churn-Prediction-using-Machine-Learning/
+Customer-Churn-Prediction-using-ML/
 │
 ├── Customer_churn.ipynb
 │
@@ -134,12 +134,12 @@ Customer-Churn-Prediction-using-Machine-Learning/
 └── README.md
 ```
 
-## ▶️ How to Run the Project
+##  How to Run the Project
 
 ### Step 1: Clone the Repository
 
 ```bash
-
+git clone https://github.com/Hemalatha217/Customer_Churn_prediction_using_ML.git
 ```
 
 ### Step 2: Open the Project Folder
@@ -164,7 +164,7 @@ jupyter notebook
 
 Open `Customer_churn.ipynb` and execute the cells one by one.
 
-## 💡 Applications
+##  Applications
 
 - Customer retention management.
 - Identifying customers who may leave a company.
@@ -172,7 +172,7 @@ Open `Customer_churn.ipynb` and execute the cells one by one.
 - Supporting business decision-making.
 - Developing customer retention strategies.
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - Try other Machine Learning algorithms.
 - Improve model accuracy.
@@ -180,7 +180,7 @@ Open `Customer_churn.ipynb` and execute the cells one by one.
 - Develop a web application for customer churn prediction.
 - Provide predictions for new customer records.
 
-## 📝 Conclusion
+##  Conclusion
 
 This project demonstrates how Machine Learning can be used to predict customer churn using customer data.
 
@@ -188,7 +188,7 @@ The Logistic Regression model achieved approximately 79.98% accuracy on the test
 
 ---
 
-## 📌 Project Information
+##  Project Information
 
 - **Project Name:** Customer Churn Prediction Using Machine Learning
 - **Project Category:** Machine Learning
@@ -200,4 +200,4 @@ The Logistic Regression model achieved approximately 79.98% accuracy on the test
 ---
 
 **GitHub Repository:**
-
+https://github.com/Hemalatha217/Customer_Churn_prediction_using_ML.git
